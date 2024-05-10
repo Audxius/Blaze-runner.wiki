@@ -3,18 +3,17 @@
 
 ***
 
-**## Komandos DEA nariai**
+##** Komandos DEA nariai** ***
 
-***
 Žaidimo autoriai Kauno technologijos universiteto, Informatikos inžinerijos, IFIN-2/1 grupės studentai: Donatas Andruška, Audrius Barauskis, Erikas Bijeikis ir Evelina Sakalauskaitė.
 
-**## Projekto aprašymas**
+## **Projekto aprašymas##** ***
 
 ***
 Blaze runner - tai 2D kovinis veiksmo žaidimas, skirtas vienam žaidėjui. Žaidimo tikslas yra pereiti lygius, siekiant surinkti kuo daugiau taškų ir pagerinti asmeninius rekordus. Šis žaidimas skirtas 
 
 
-**## Techninis aprašymas**
+##** Techninis aprašymas** ***
 
 ***
 Žaidimas kurtas naudojant atvirojo kodo žaidimų kūrimo variklį „Godot“. Projekto valdymui bei komandos darbui naudota „Jira“, bedravimui „Discord“ platforma.
@@ -27,19 +26,19 @@ Ginklų pasirinkimo meniu
 
 Pilnas ir išsamus techninių užduočių sąrašas (backlog) čia.
 
-**## Architektūra**
+##** Architektūra** ***
 
 ***
 
 
 
 
-## **Testavimas**
+## **Testavimas** ***
 
 ***
 
 
-## **Vartotojo dokumentacija**
+## **Vartotojo dokumentacija** ***
 
 ***
 Atsidarius žaidimą, matomas pradinis ekranas.
