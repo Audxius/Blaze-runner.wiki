@@ -65,5 +65,13 @@ Paspaudus eiti į kitą langą, atidaromas žaidimo arenos langas
 Visuose lygiuose galima:
 Paspaudus P klavišą sustabdyti žaidimą
 
-Žaidimo pagrindinės taisyklės
-Žaidėjo veikėjas juda naudojant AWSD
+Žaidėjo veikėjas:
+* juda naudojant WASD klavišus,
+* gali pašokti su SPACE klavišu.
+
+Pasirinkti norimą naudoti ginklą galima skaičių eilėje esančiais klavišais.
+(Atkreipkite dėmesį, jog norint pasirinkti ginklą ir jų eiliškumą reikia tai padaryti ginklų pasirinkimo lange.)
+
+# Pagrindinės žaidimo taisyklės
+
+Numirus arba perėjus lygį rodoma Leaderboard, kuriame rodoma anksčiau surinktų taškų kiekis. Šie rezultatai yra lokalūs, matomi tik jūsų naudojamame įrenginyje ir nėra galimybės juos perkelti į kitą įrenginį.
