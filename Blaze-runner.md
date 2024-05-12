@@ -43,24 +43,24 @@ Lygyje yra žaidėjo, priešų ir kiti objektai. Žaidėjo klasėje aprašyta jo
 ## Vartotojo dokumentacija
 
 Atsidarius žaidimą, matomas pradinis ekranas.
-<img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/tittlescreen.png" width="1000">
+<img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/tittlescreen.png" width="700">
 Pradiniame ekrane reikia paspausti **Enter** klavišą.
 
 
 Atlikus prieš tai aprašytus veiksmus atidaromas pagrindinis meniu.
-<img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/menu.png" width="1000">
+<img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/menu.png" width="600">
 Pagrindiniame meniu galima atlikti šiuos veiksmus:
 * Paspauti PLAY mygtuką
 * Paspausti EXIT mygtuką, kad išeiti iš žaidimo
 
 
 Meniu mygtukas PLAY, atidaro žaidimo lygio pasirinkimo langą.
-<img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/selectlevel.png" width="1000">
+<img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/selectlevel.png" width="700">
 Šiame lange galima pasirinkti žaidimo lygį.
 
 
 Pasirinkus norimą žaidimo lygį, atidaromas ginklų pasirinkimo meniu.
-<img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/selectedGuns.png" width="1000">
+<img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/selectedGuns.png" width="700">
 
 Šiame lange, be ginklų pasirinkimo, galima atlikti šiuos veiksmus:
 * Grįžti į lygio pasirinkimą 
@@ -68,7 +68,7 @@ Pasirinkus norimą žaidimo lygį, atidaromas ginklų pasirinkimo meniu.
 
 
 Paspaudus eiti į kitą langą, atidaromas žaidimo arenos langas
-<img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/start.png" width="1000">
+<img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/start.png" width="700">
 Visuose lygiuose galima:
 * Paspaudus Esc klavišą sustabdyti žaidimą
 
@@ -92,6 +92,6 @@ Pasirinkti norimą naudoti ginklą galima skaičių eilėje esančiais klavišai
 * gyvybių papildymą <img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/gyvybiu.png" height="80">
 
 Perėjus lygį rodomas Level Finished langas, kuriame rodoma lentelė, kurioje aprašoma anksčiau surinktų taškų rekordai, lygio perėjimo laikas ir data. Šie rezultatai yra lokalūs, matomi tik jūsų naudojamame įrenginyje ir nėra galimybės juos perkelti į kitą įrenginį.
-<img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/levelFinished.png" width="500">
+<img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/levelFinished.png" width="700">
 
 
