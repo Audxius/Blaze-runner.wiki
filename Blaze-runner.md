@@ -43,24 +43,24 @@ Lygyje yra žaidėjo, priešų ir kiti objektai. Žaidėjo klasėje aprašyta jo
 ## Vartotojo dokumentacija
 
 Atsidarius žaidimą, matomas pradinis ekranas.
-![pradinis ekranas](https://github.com/Audxius/Blaze-runner/blob/main/wiki/tittlescreen.png)
+<img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/tittlescreen.png" height="1000">
 Pradiniame ekrane reikia paspausti **Enter** klavišą.
 
 
 Atlikus prieš tai aprašytus veiksmus atidaromas pagrindinis meniu.
-![meniu](https://github.com/Audxius/Blaze-runner/blob/main/wiki/menu.png)
+<img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/menu.png" height="1000">
 Pagrindiniame meniu galima atlikti šiuos veiksmus:
 * Paspauti PLAY mygtuką
 * Paspausti EXIT mygtuką, kad išeiti iš žaidimo
 
 
 Meniu mygtukas PLAY, atidaro žaidimo lygio pasirinkimo langą.
-![lygio pasirinkimas](https://github.com/Audxius/Blaze-runner/blob/main/wiki/selectlevel.png)
+<img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/selectlevel.png" height="1000">
 Šiame lange galima pasirinkti žaidimo lygį.
 
 
 Pasirinkus norimą žaidimo lygį, atidaromas ginklų pasirinkimo meniu.
-![ginklu pasirinkimas](https://github.com/Audxius/Blaze-runner/blob/main/wiki/selectedGuns.png)
+<img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/selectedGuns.png" height="1000">
 
 Šiame lange, be ginklų pasirinkimo, galima atlikti šiuos veiksmus:
 * Grįžti į lygio pasirinkimą 
@@ -68,7 +68,7 @@ Pasirinkus norimą žaidimo lygį, atidaromas ginklų pasirinkimo meniu.
 
 
 Paspaudus eiti į kitą langą, atidaromas žaidimo arenos langas
-![zaidimo langas](https://github.com/Audxius/Blaze-runner/blob/main/wiki/start.png)
+<img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/start.png" height="1000">
 Visuose lygiuose galima:
 * Paspaudus Esc klavišą sustabdyti žaidimą
 
@@ -86,13 +86,12 @@ Pasirinkti norimą naudoti ginklą galima skaičių eilėje esančiais klavišai
 * Veikėjas turi nustytą gyvybių skaičių (HP), jei išnaudojamos visas gyvybės veikėjas numiršta ir lygis pradedamas iš naujo
 * Skirtingo tipo priešai daro skirtingo dydžio žalą veikėjui
 * Veikėjas nužudęs skirtingo tipo priešus gauna tam tikrą skaičių taškų
-* Veikėjas žaidime gali naikinti dėžės tipo objektus <img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/deze.png" width="146" height="72">
+* Veikėjas žaidime gali naikinti dėžės tipo objektus <img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/deze.png"  height="72"> ir iš jų gauti: 
+* kulkų papildymą <img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/papildymas.png" height="80">
 
-ir iš jų gauti: 
-* kulkų papildymą <img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/papildymas.png" height="100">
-* gyvybių papildymą <img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/gyvybiu.png" height="100">
+* gyvybių papildymą <img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/gyvybiu.png" height="80">
 
 Perėjus lygį rodomas Level Finished langas, kuriame rodoma lentelė, kurioje aprašoma anksčiau surinktų taškų rekordai, lygio perėjimo laikas ir data. Šie rezultatai yra lokalūs, matomi tik jūsų naudojamame įrenginyje ir nėra galimybės juos perkelti į kitą įrenginį.
-![level finished](https://github.com/Audxius/Blaze-runner/blob/main/wiki/levelFinished.png)
+<img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/levelFinished.png" height="1000">
 
 
