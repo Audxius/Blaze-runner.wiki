@@ -37,7 +37,7 @@ Lygyje yra žaidėjo, priešų ir kiti objektai. Žaidėjo klasėje aprašyta jo
 
 ## Testavimas
 
-![testavimo lentelė](https://github.com/Audxius/Blaze-runner/blob/main/wiki/testavimas.png)
+![testavimo lentelė](https://github.com/Audxius/Blaze-runner/blob/main/wiki/testavimas2.png)
 
 
 ## Vartotojo dokumentacija
@@ -83,9 +83,9 @@ Pasirinkti norimą naudoti ginklą galima skaičių eilėje esančiais klavišai
 * Veikėjas turi nustytą gyvybių skaičių (HP), jei išnaudojamos visas gyvybės veikėjas numiršta ir lygis pradedamas iš naujo
 * Skirtingo tipo priešai daro skirtingo dydžio žalą veikėjui
 * Veikėjas nužudęs skirtingo tipo priešus gauna tam tikrą skaičių taškų
+Veikėjas žaidime gali naikinti dėžės tipo objektus ![dezes objektas](https://github.com/Audxius/Blaze-runner/blob/main/wiki/deze.png)
 
-
-
+ir iš jų gauti: kulkų ![kulku papildymas](https://github.com/Audxius/Blaze-runner/blob/main/wiki/papildymas.png)arba gyvybių ![gyvybes](https://github.com/Audxius/Blaze-runner/blob/main/wiki/gyvybiu.png)papildymą.
 
 Perėjus lygį rodomas Level Finished langas, kuriame rodoma lentelė, kurioje aprašoma anksčiau surinktų taškų kiekis, lygio perėjimo laikas ir data. Šie rezultatai yra lokalūs, matomi tik jūsų naudojamame įrenginyje ir nėra galimybės juos perkelti į kitą įrenginį.
 ![level finished](https://github.com/Audxius/Blaze-runner/blob/main/wiki/levelFinished.png)
