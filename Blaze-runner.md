@@ -3,7 +3,11 @@
 
 ## Komandos DEA nariai
 
-Žaidimo autoriai Kauno technologijos universiteto, Informatikos inžinerijos, IFIN-2/1 grupės studentai: Donatas Andruška, Audrius Barauskis, Erikas Bijeikis ir Evelina Sakalauskaitė.
+Žaidimo autoriai Kauno technologijos universiteto, Informatikos inžinerijos, IFIN-2/1 grupės studentai: 
+* Donatas Andruška – programuotojas,
+* Audrius Barauskis: – projekto vadovas, programuotojas,
+* Erikas Bijeikis – garso ir lygių dizaineris,
+* Evelina Sakalauskaitė – dizainerė, testuotoja.
 
 ## Projekto aprašymas
 
@@ -96,6 +100,6 @@ Visuose lygiuose galima:
 * gyvybių papildymą <img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/gyvybiu.png" height="80">
 
 
-Perėjus lygį rodomas Level Finished langas, kuriame rodoma lentelė, kurioje aprašoma anksčiau surinktų taškų rekordai, lygio perėjimo laikas ir data. Šie rezultatai yra lokalūs, matomi tik jūsų naudojamame įrenginyje ir nėra galimybės juos perkelti į kitą įrenginį.
+Perėjus lygį rodomas Level Finished langas, kuriame rodoma lentelė, kurioje aprašoma anksčiau surinktų taškų rekordai, lygio perėjimo laikas ir data. 
 
 <img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/levelFinished.png" width="700">
