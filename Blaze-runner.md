@@ -43,31 +43,31 @@ Lygyje yra žaidėjo, priešų ir kiti objektai. Žaidėjo klasėje aprašyta jo
 ## Vartotojo dokumentacija
 
 Atsidarius žaidimą, matomas pradinis ekranas.
+![pradinis ekranas](https://github.com/Audxius/Blaze-runner/blob/main/wiki/tittlescreen.png)
 
 Pradiniame ekrane reikia paspausti Enter klavišą.
 
-
 Atlikus prieš tai aprašytus veiksmus atidaromas pagrindinis meniu.
-
+![meniu](https://github.com/Audxius/Blaze-runner/blob/main/wiki/menu.png)
 Pagrindiniame meniu galima atlikti šiuos veiksmus:
 * Paspauti PLAY mygtuką
 * Paspausti EXIT mygtuką, kad išeiti iš žaidimo
 
 Meniu mygtukas PLAY, atidaro žaidimo lygio pasirinkimo langą.
-
+![lygio pasirinkimas](https://github.com/Audxius/Blaze-runner/blob/main/wiki/selectlevel.png)
 Šiame lange galima pasirinkti žaidimo lygį.
 
 Pasirinkus norimą žaidimo lygį, atidaromas ginklų pasirinkimo meniu.
-
+![ginklu pasirinkimas](https://github.com/Audxius/Blaze-runner/blob/main/wiki/selectedGuns.png)
 
 Šiame lange, be ginklų pasirinkimo, galima atlikti šiuos veiksmus:
-* Grįžti į lygio pasirinkimą
+* Grįžti į lygio pasirinkimą 
 * Eiti į kitą langą
 
 Paspaudus eiti į kitą langą, atidaromas žaidimo arenos langas
-
+![zaidimo langas](https://github.com/Audxius/Blaze-runner/blob/main/wiki/start.png)
 Visuose lygiuose galima:
-Paspaudus P klavišą sustabdyti žaidimą
+Paspaudus Esc klavišą sustabdyti žaidimą
 
 Žaidėjo veikėjas:
 * juda naudojant WASD klavišus,
@@ -76,6 +76,18 @@ Paspaudus P klavišą sustabdyti žaidimą
 Pasirinkti norimą naudoti ginklą galima skaičių eilėje esančiais klavišais.
 (Atkreipkite dėmesį, jog norint pasirinkti ginklą ir jų eiliškumą reikia tai padaryti ginklų pasirinkimo lange.)
 
+
 # Pagrindinės žaidimo taisyklės
 
-Numirus arba perėjus lygį rodoma Leaderboard, kuriame rodoma anksčiau surinktų taškų kiekis. Šie rezultatai yra lokalūs, matomi tik jūsų naudojamame įrenginyje ir nėra galimybės juos perkelti į kitą įrenginį.
+* Veikėjas arenoje gali judėti pirmyn, atgal bei pašokti
+* Veikėjas turi nustytą gyvybių skaičių (HP), jei išnaudojamos visas gyvybės veikėjas numiršta ir lygis pradedamas iš naujo
+* Skirtingo tipo priešai daro skirtingo dydžio žalą veikėjui
+* Veikėjas nužudęs skirtingo tipo priešus gauna tam tikrą skaičių taškų
+
+
+
+
+Perėjus lygį rodomas Level Finished langas, kuriame rodoma lentelė, kurioje aprašoma anksčiau surinktų taškų kiekis, lygio perėjimo laikas ir data. Šie rezultatai yra lokalūs, matomi tik jūsų naudojamame įrenginyje ir nėra galimybės juos perkelti į kitą įrenginį.
+![level finished](https://github.com/Audxius/Blaze-runner/blob/main/wiki/levelFinished.png)
+
+
