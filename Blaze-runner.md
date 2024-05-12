@@ -45,7 +45,7 @@ Lygyje yra žaidėjo, priešų ir kiti objektai. Žaidėjo klasėje aprašyta jo
 Atsidarius žaidimą, matomas pradinis ekranas.
 ![pradinis ekranas](https://github.com/Audxius/Blaze-runner/blob/main/wiki/tittlescreen.png)
 
-Pradiniame ekrane reikia paspausti Enter klavišą.
+Pradiniame ekrane reikia paspausti **Enter** klavišą.
 
 Atlikus prieš tai aprašytus veiksmus atidaromas pagrindinis meniu.
 ![meniu](https://github.com/Audxius/Blaze-runner/blob/main/wiki/menu.png)
@@ -83,11 +83,13 @@ Pasirinkti norimą naudoti ginklą galima skaičių eilėje esančiais klavišai
 * Veikėjas turi nustytą gyvybių skaičių (HP), jei išnaudojamos visas gyvybės veikėjas numiršta ir lygis pradedamas iš naujo
 * Skirtingo tipo priešai daro skirtingo dydžio žalą veikėjui
 * Veikėjas nužudęs skirtingo tipo priešus gauna tam tikrą skaičių taškų
-Veikėjas žaidime gali naikinti dėžės tipo objektus ![dezes objektas](https://github.com/Audxius/Blaze-runner/blob/main/wiki/deze.png)
+* Veikėjas žaidime gali naikinti dėžės tipo objektus ![dezes objektas](https://github.com/Audxius/Blaze-runner/blob/main/wiki/deze.png)
 
-ir iš jų gauti: kulkų ![kulku papildymas](https://github.com/Audxius/Blaze-runner/blob/main/wiki/papildymas.png)arba gyvybių ![gyvybes](https://github.com/Audxius/Blaze-runner/blob/main/wiki/gyvybiu.png)papildymą.
+ir iš jų gauti: 
+* kulkų papildymą ![kulku papildymas](https://github.com/Audxius/Blaze-runner/blob/main/wiki/papildymas.png)
+* gyvybių papildymą ![gyvybes](https://github.com/Audxius/Blaze-runner/blob/main/wiki/gyvybiu.png)
 
-Perėjus lygį rodomas Level Finished langas, kuriame rodoma lentelė, kurioje aprašoma anksčiau surinktų taškų kiekis, lygio perėjimo laikas ir data. Šie rezultatai yra lokalūs, matomi tik jūsų naudojamame įrenginyje ir nėra galimybės juos perkelti į kitą įrenginį.
+Perėjus lygį rodomas Level Finished langas, kuriame rodoma lentelė, kurioje aprašoma anksčiau surinktų taškų rekordai, lygio perėjimo laikas ir data. Šie rezultatai yra lokalūs, matomi tik jūsų naudojamame įrenginyje ir nėra galimybės juos perkelti į kitą įrenginį.
 ![level finished](https://github.com/Audxius/Blaze-runner/blob/main/wiki/levelFinished.png)
 
 
