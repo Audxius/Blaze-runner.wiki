@@ -89,8 +89,8 @@ Pasirinkti norimą naudoti ginklą galima skaičių eilėje esančiais klavišai
 * Veikėjas žaidime gali naikinti dėžės tipo objektus <img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/deze.png" width="146" height="72">
 
 ir iš jų gauti: 
-* kulkų papildymą <img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/papildymas.png" width="326" height="134">
-* gyvybių papildymą <img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/gyvybiu.png" width="202" height="92">
+* kulkų papildymą <img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/papildymas.png" height="100">
+* gyvybių papildymą <img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/gyvybiu.png" height="100">
 
 Perėjus lygį rodomas Level Finished langas, kuriame rodoma lentelė, kurioje aprašoma anksčiau surinktų taškų rekordai, lygio perėjimo laikas ir data. Šie rezultatai yra lokalūs, matomi tik jūsų naudojamame įrenginyje ir nėra galimybės juos perkelti į kitą įrenginį.
 ![level finished](https://github.com/Audxius/Blaze-runner/blob/main/wiki/levelFinished.png)
