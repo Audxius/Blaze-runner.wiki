@@ -5,7 +5,7 @@
 
 Žaidimo autoriai Kauno technologijos universiteto, Informatikos inžinerijos, IFIN-2/1 grupės studentai: 
 * Donatas Andruška – programuotojas,
-* Audrius Barauskis: – projekto vadovas, programuotojas,
+* Audrius Barauskis – projekto vadovas, programuotojas,
 * Erikas Bijeikis – garso ir lygių dizaineris,
 * Evelina Sakalauskaitė – dizainerė, testuotoja.
 
