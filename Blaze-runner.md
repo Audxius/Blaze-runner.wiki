@@ -92,6 +92,6 @@ Pasirinkti norimą naudoti ginklą galima skaičių eilėje esančiais klavišai
 * gyvybių papildymą <img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/gyvybiu.png" height="80">
 
 Perėjus lygį rodomas Level Finished langas, kuriame rodoma lentelė, kurioje aprašoma anksčiau surinktų taškų rekordai, lygio perėjimo laikas ir data. Šie rezultatai yra lokalūs, matomi tik jūsų naudojamame įrenginyje ir nėra galimybės juos perkelti į kitą įrenginį.
-<img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/levelFinished.png" width="1000">
+<img src="https://github.com/Audxius/Blaze-runner/blob/main/wiki/levelFinished.png" width="500">
 
 
