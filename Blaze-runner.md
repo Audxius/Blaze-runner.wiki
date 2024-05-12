@@ -18,11 +18,15 @@ Blaze runner - tai 2D kovinis veiksmo žaidimas, skirtas vienam žaidėjui. Žai
 
 Pagrindinis projekto techninis reikalavimas - sukurti pilnai veikiantį 2D žaidimą, kuriame žaidėjas galėtų rinkti taškus eliminuodamas skirtingų tipų priešus. Pagrindinės įgyvendintos užduotys:
 
-Meniu su atitinkamais mygtukais: Play, Exit
-Lygio pasirinkimo meniu
-Ginklų pasirinkimo meniu
+* Užprogramuota žaidėjo šaudymo sistema
+* Užprogramuotas priešų elgėsys 
+* Sukurti pagrindinio veikėjo ir priešų dizainai
+* Sukurti lygio dizainai bei išplanavimai
+* Padaryta sistema, kad išsaugotų ir rodytų surinktus taškus
+* Sukurta laiko sistema
+* t.t..
 
-Pilnas ir išsamus techninių užduočių sąrašas (backlog) čia.
+Pilnas ir išsamus techninių užduočių sąrašas (backlog) [čia](https://github.com/Audxius/Blaze-runner/wiki/Backlog).
 
 ## Architektūra
 
@@ -33,7 +37,7 @@ Lygyje yra žaidėjo, priešų ir kiti objektai. Žaidėjo klasėje aprašyta jo
 
 ## Testavimas
 
-
+![testavimo lentelė](https://github.com/Audxius/Blaze-runner/blob/main/wiki/testavimas.png)
 
 
 ## Vartotojo dokumentacija
