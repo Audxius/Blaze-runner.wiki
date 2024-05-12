@@ -79,9 +79,9 @@ Visuose lygiuose galima:
 Žaidėjo veikėjas:
 * juda naudojant WASD klavišus,
 * gali pašokti su SPACE klavišu.
-
-Pasirinkti norimą naudoti ginklą galima skaičių eilėje esančiais klavišais.
-* (Atkreipkite dėmesį, jog norint pasirinkti ginklą ir jų eiliškumą reikia tai padaryti ginklų pasirinkimo lange.)
+* gali iš perkrauti kulkas su R klavišu
+* Pasirinkti norimą naudoti ginklą galima skaičių eilėje esančiais klavišais.
+(Atkreipkite dėmesį, jog norint pasirinkti ginklą ir jų eiliškumą reikia tai padaryti ginklų pasirinkimo lange.)
 
 
 # Pagrindinės žaidimo taisyklės
